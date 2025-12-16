@@ -1,0 +1,162 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    background-color: #530000; 
+    color: white;
+    transition: background-color 0.5s ease;
+    font-size: 1rem; 
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    list-style: none;
+}
+
+.contenedor {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    margin: 1rem auto;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.tarjetas-section {
+    display: flex;
+    flex-direction: column; 
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+.responsive-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+input {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: none;
+}
+
+
+@media (min-width: 768px) {
+    body {
+        background-color: #4ecdc4;
+    }
+
+    body {
+        font-size: 1.1rem;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .menu-icon {
+        display: none;
+    }
+
+    .tarjetas-section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+@media (min-width: 992px) {
+    .contenedor {
+        max-width: 800px;
+        padding: 3rem;
+    }
+
+    .tarjetas-section {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    
+    .responsive-form {
+        flex-direction: row;
+        align-items: flex-end;
+        max-width: 800px;
+    }
+
+}
+
+@media (min-width: 1200px) {
+    body {
+        background-color: #000000; 
+    }
+    
+    .contenedor {
+        border: 2px solid #4ecdc4;
+    }
+
+    }
+
+@media print {
+    body {
+        background-color: white; 
+        color: black;
+        font-size: 12pt;
+    }
+
+    .navbar, .formulario-section, .indicador {
+        display: none; 
+    }
+
+    .contenedor {
+        border: 1px solid #000;
+        width: 100%;
+        max-width: none;
+        color: black;
+    }
+    
+    h1 {
+        color: black;
+        border-bottom: 1px solid black;
+    }
+}
