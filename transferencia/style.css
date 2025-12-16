@@ -1,4 +1,4 @@
-/* BASE - MOBILE FIRST */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +11,6 @@ body {
     color: #f2f2f2;
 }
 
-/* NAVBAR */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -24,7 +23,6 @@ body {
     display: none;
 }
 
-/* HERO */
 .hero {
     text-align: center;
     padding: 3rem 1rem;
@@ -44,7 +42,6 @@ body {
     border-radius: 4px;
 }
 
-/* BENEFICIOS */
 .beneficios {
     padding: 2rem 1rem;
 }
@@ -56,7 +53,6 @@ body {
     border-radius: 4px;
 }
 
-/* FORMULARIO */
 .formulario {
     padding: 2rem 1rem;
     background: #111;
@@ -79,14 +75,12 @@ form button {
     cursor: pointer;
 }
 
-/* FOOTER */
 footer {
     text-align: center;
     padding: 1rem;
     background: #000;
 }
 
-/* DESKTOP */
 @media (min-width: 768px) {
     .nav-links {
         display: flex;
